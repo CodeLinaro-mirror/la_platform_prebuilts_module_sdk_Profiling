@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.os.profiling.anomaly {
+
+  public final class AnomalyDetectorFrameworkInitializer {
+    method public static void registerServiceWrappers();
+  }
+
+}
+
